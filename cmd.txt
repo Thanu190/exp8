@@ -1,0 +1,35 @@
+npm init -y
+npm install express mongoose bcrypt
+
+mongodb://127.0.0.1:27017/AuthDB- to check in mongodb, about the hashed password 
+
+API 1: User Registration
+•	Method: POST
+•	URL: http://localhost:3000/auth/register
+•	Body → raw → JSON
+{
+    "username": "student1",
+    "password": "12345"
+}
+Response:
+{
+    "message": "User registered successfully"
+}
+
+API 2: User Login
+•	Method: POST
+•	URL: http://localhost:3000/auth/login
+•	Body → raw → JSON
+
+{
+    "username": "student1",
+    "password": "12345"
+}
+Response:
+{
+    "message": "Login successful"
+}
+If an incorrect password is entered:
+{
+    "message": "Invalid username or password"
+}
