@@ -1,7 +1,10 @@
+ROUTES =>auth.js
+MODELS=>User.js
+
 npm init -y
 npm install express mongoose bcrypt
 
-mongodb://127.0.0.1:27017/AuthDB- to check in mongodb, about the hashed password 
+mongodb://127.0.0.1:27017/AuthDB  to check in mongodb, about the hashed password 
 
 API 1: User Registration
 •	Method: POST
